@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hans Juliandi Joan — Staff HRGA</title>
+  <meta name="description" content="Hans Juliandi Joan — Staff Human Resource & General Affair di Bandung." />
+  <meta property="og:title" content="Hans Juliandi Joan — Staff HRGA" />
+  <meta property="og:image" content="assets/img/profile.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,12 92,88 70,88 50,50 30,88 8,88' fill='%23a78bfa'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-stars" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Beranda">
+        <svg viewBox="0 0 100 100" width="36" height="36"><polygon points="50,12 92,88 70,88 50,50 30,88 8,88" fill="currentColor"/></svg>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="active" data-i18n="nav.home">Beranda</a>
+        <a href="#about" data-i18n="nav.about">Tentang</a>
+        <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#projects" data-i18n="nav.projects">Proyek</a>
+        <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+        <a href="#contact" data-i18n="nav.contact">Kontak</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Ganti bahasa">
+          <span data-lang="id">ID</span><span data-lang="en">EN</span>
+        </button>
+        <a href="#contact" class="btn btn--outline btn--sm nav__cta"><span data-i18n="nav.cta">Hubungi Saya</span> <span class="arrow">→</span></a>
+        <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow" id="heroEyebrow"></p>
+          <h1 class="hero__title">
+            <span id="heroLine1"></span> <span class="gradient-text" id="heroAccent"></span><br />
+            <span id="heroLine2"></span>
+          </h1>
+          <p class="hero__sub" id="heroSub"></p>
+          <div class="hero__btns">
+            <a href="#projects" class="btn btn--light"><span data-i18n="hero.explore">Lihat Portofolio</span> <span class="arrow">→</span></a>
+            <a href="#" class="btn btn--ghost" id="cvBtn" download>
+              <span class="btn__icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+              </span>
+              <span data-i18n="hero.cv">Unduh CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="orbit orbit--1"><span class="planet planet--sm"></span></div>
+          <div class="orbit orbit--2"><span class="planet planet--md"></span></div>
+          <div class="moon"></div>
+          <div class="photo-frame">
+            <img id="heroPhoto" src="assets/img/profile.jpg" alt="Foto profil" />
+          </div>
+          <div class="hero__badge">
+            <span class="dot"></span>
+            <span data-i18n="hero.available">Terbuka untuk peluang baru</span>
+          </div>
+        </div>
+
+        <ul class="hero__side" id="heroSide" aria-hidden="true"></ul>
+      </div>
+
+      <div class="container">
+        <div class="stats reveal" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT + WHAT I DO ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__intro reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">Apa yang saya kerjakan</p>
+          <h2 class="section-title">
+            <span data-i18n="about.title1">MEMBANGUN</span><br />
+            <span class="gradient-text" data-i18n="about.title2">TEMPAT KERJA</span><br />
+            <span data-i18n="about.title3">YANG LEBIH BAIK</span>
+          </h2>
+          <p class="muted" id="aboutText"></p>
+          <a href="#experience" class="btn btn--outline btn--sm"><span data-i18n="about.more">Lihat Pengalaman</span> <span class="arrow">→</span></a>
+        </div>
+        <div class="services" id="services"></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="exp.eyebrow">Pengalaman Kerja</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="proj.eyebrow">Proyek & Inisiatif Unggulan</p>
+        </div>
+        <div class="projects" id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="process.eyebrow">Cara Saya Bekerja</p>
+        </div>
+        <div class="process reveal" id="process"></div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS / TOOLS ============ -->
+    <section class="section section--tight" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="skills.eyebrow">Keahlian & Tools</p>
+        </div>
+        <div class="tools reveal" id="tools"></div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CERTS ============ -->
+    <section class="section section--tight">
+      <div class="container edu">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="edu.eyebrow">Pendidikan</p>
+          <div class="edu__list" id="eduList"></div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="cert.eyebrow">Sertifikasi</p>
+          <div class="edu__list" id="certList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner reveal">
+        <div class="cta__quote">
+          <span class="cta__mark">“</span>
+          <h2>
+            <span data-i18n="cta.line1">MARI</span><br />
+            <span data-i18n="cta.line2">BEKERJA SAMA</span><br />
+            <span class="gradient-text" data-i18n="cta.line3">MEMBANGUN TIM HEBAT.</span>
+          </h2>
+        </div>
+        <div class="cta__divider"></div>
+        <p class="muted cta__text" data-i18n="cta.text">Punya lowongan atau ingin berdiskusi? Saya selalu terbuka untuk peluang kerja dan kolaborasi baru.</p>
+        <div class="cta__links" id="contactLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> <span id="footerName"></span>. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></p>
+      <a href="#home" class="muted" data-i18n="footer.top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
